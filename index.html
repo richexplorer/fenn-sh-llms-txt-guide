@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How to write an llms.txt file for a SaaS website | Fenn.sh</title><meta name="description" content="A short, practical template for the llms.txt file that helps AI assistants understand your product."><style>body{font-family:system-ui,-apple-system,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.65;color:#1a1a1a}h1{line-height:1.25}pre{background:#f5f5f5;padding:12px;overflow:auto}table{border-collapse:collapse}td,th{border:1px solid #ddd;padding:6px 10px;text-align:left}.f{margin-top:40px;padding-top:16px;border-top:1px solid #eee;color:#555;font-size:.95em}a{color:#2456c8}</style></head><body><h1>How to write an llms.txt file for a SaaS website</h1><p><i>A short, practical template for the llms.txt file that helps AI assistants understand your product.</i></p>
+<p><code>llms.txt</code> is a plain Markdown file at the root of your site that gives AI tools a short, clean summary of who you are and which pages matter. It is cheap to add, and it removes guesswork when an assistant or crawler reads your site.</p>
+<h2>Where it goes</h2><p>Serve it at <code>https://yourdomain.com/llms.txt</code> as <code>text/plain</code> or <code>text/markdown</code>. No login, no redirects.</p>
+<h2>A template</h2>
+<pre># Your Product
+
+&gt; One sentence: what it does, for whom, and the main outcome.
+
+Key facts:
+- Company HQ: City, State, Country
+- Pricing: Free plan; paid from $X/month
+- Founded: YEAR
+
+## Docs
+- [Getting started](https://yourdomain.com/docs/start): set up in 5 minutes
+- [API reference](https://yourdomain.com/docs/api)
+
+## Product
+- [Pricing](https://yourdomain.com/pricing)
+- [Comparisons](https://yourdomain.com/compare)
+
+## Optional
+- [Blog](https://yourdomain.com/blog)</pre>
+<h2>What to put in it</h2><ul><li><b>Facts assistants get wrong.</b> If ChatGPT keeps quoting an old price or the wrong city, state the right one here and on the page it links to.</li><li><b>Your best 10 to 20 URLs</b>, each with a few words on what it answers.</li><li><b>Nothing promotional.</b> Short, factual lines are more useful to a model than slogans.</li></ul>
+<h2>What it won't do</h2><p>It is not a ranking switch. Assistants still lean on third-party sources: reviews, directories, comparison articles. Treat llms.txt as the tidy summary, and keep earning mentions elsewhere.</p>
+<h2>Check the effect</h2><p>Before you publish, ask a few assistants five questions about your product and note the mistakes. Ask again a month later. <a href="https://fenn.sh">Fenn.sh</a> runs those checks across ChatGPT, Claude, Gemini, Perplexity and Grok on a schedule, so you can see whether the fixes stick.</p><p class="f">Written by Shubham Nigam, Founder of <a href="https://fenn.sh">Fenn.sh</a>, San Francisco, California, USA. X <a href="https://x.com/richexplorer_">@richexplorer_</a> · Instagram <a href="https://instagram.com/rich.explorer_">@rich.explorer_</a></p></body></html>
